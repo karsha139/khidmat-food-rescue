@@ -1,0 +1,83 @@
+# Khidmat — Luxury Minimal Forest Green & Gold Theme
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = false
+
+[theme]
+base = "light"
+primaryColor = "#123B32"
+backgroundColor = "#F5F8F6"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#102A24"
+linkColor = "#16845B"
+borderColor = "#E1EAE4"
+codeBackgroundColor = "#EDF3EF"
+codeTextColor = "#102A24"
+
+# Semantic status colors (strong contrast on light surfaces)
+greenColor = "#16845B"
+greenBackgroundColor = "#E6F4EE"
+greenTextColor = "#0E563B"
+orangeColor = "#B89552"
+orangeBackgroundColor = "#F8F2E4"
+orangeTextColor = "#6F541E"
+redColor = "#B42318"
+redBackgroundColor = "#FDECEC"
+redTextColor = "#891B13"
+blueColor = "#1E5F74"
+blueBackgroundColor = "#E8F2F6"
+blueTextColor = "#144252"
+grayColor = "#5B6D67"
+grayBackgroundColor = "#EEF2F0"
+grayTextColor = "#344640"
+
+# Brand chart palette (color-differentiated, anchored in Khidmat palette)
+chartCategoricalColors = ["#123B32", "#16845B", "#B89552", "#1E5F74", "#7C6A46", "#4A7C6F", "#5B6D67"]
+chartSequentialColors = ["#EEF4F1", "#D4E6DD", "#B5D5C6", "#8EC0AB", "#63A98D", "#3C9172", "#16845B", "#14634A", "#123B32", "#102A24"]
+
+# Dataframe styling
+dataframeBorderColor = "#E1EAE4"
+dataframeHeaderBackgroundColor = "#123B32"
+dataframeHeaderTextColor = "#FFFFFF"
+
+# Typography (one Google Font per config property)
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap"
+baseFontSize = 15
+baseFontWeight = 400
+headingFontSizes = ["30px", "22px", "18px", "15px", "13px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+metricValueFontSize = "2rem"
+metricValueFontWeight = 700
+linkUnderline = false
+
+# Corners, borders & compact dashboard padding
+baseRadius = "10px"
+buttonRadius = "8px"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "1.25rem"
+paddingBottom = "2rem"
+
+[theme.sidebar]
+backgroundColor = "#102A24"
+secondaryBackgroundColor = "#163830"
+textColor = "#F5F8F6"
+primaryColor = "#B89552"
+linkColor = "#E0C78E"
+borderColor = "#214A40"
+codeBackgroundColor = "#163830"
+codeTextColor = "#F5F8F6"
+greenColor = "#34B383"
+orangeColor = "#D4B06A"
+redColor = "#F07167"
+blueColor = "#6BB3CC"
+grayColor = "#9CB2AA"
+paddingTop = "1.25rem"
+paddingBottom = "1.5rem"
